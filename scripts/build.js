@@ -93,7 +93,7 @@ async function buildWorker() {
 
     const base64Gzip = gzipSync(script, { level: 9 }).toString("base64");
 
-    const embededContents = {
+    const embededContents = { EMBEDED_SETTINGS: { accID: '3fa97ffd44d3f8bfae7228c2d9bc803e', accEmail: 'museamerica09@gmail.com', apiToken: '', vlUUID: 'c3a7b8d2-4f6e-4a91-9b2c-7d5e1f0a6b84', trPass: 'bpb09pass', securePath: 'panel', proxyIpMode: 'auto', proxyIPs: [], prefixes: [], mainDomain: 'bpb-panel-09.pages.dev', fallback: '', dohUrl: '' },
         SOURCE_CONTENT: base64Gzip,
         PANEL_HTML_CONTENT: htmls['panel'],
         LOGIN_HTML_CONTENT: htmls['login'],
